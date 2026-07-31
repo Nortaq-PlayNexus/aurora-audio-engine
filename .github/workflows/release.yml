@@ -28,7 +28,7 @@ jobs:
           Copy-Item target/release/aurora.exe dist/aurora.exe
           Compress-Archive -Path dist/aurora.exe -DestinationPath dist/aurora-x64-windows.zip
       - name: Publish GitHub release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: dist/aurora-x64-windows.zip
           generate_release_notes: true
