@@ -1,0 +1,11 @@
+# Clippy configuration for AURORA Audio Engine.
+#
+# The real-time audio path prefers explicit, predictable code over clever
+# abstractions. These overrides keep lints aligned with the DSP domain.
+
+# Allow a "todo"/"FIXME" style comment audit to surface in CI instead of
+# being suppressed silently.
+allow-dbg-in-tests = true
+
+# The engine uses many f64 fields that map 1:1 to UI sliders; grouping them
+# into structs would add friction without benefit.

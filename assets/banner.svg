@@ -1,0 +1,53 @@
+<svg width="1500" height="500" viewBox="0 0 1500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1500" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4d8bff"/>
+      <stop offset="40%" stop-color="#6f42c1"/>
+      <stop offset="75%" stop-color="#20c997"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#9db8ff"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1500" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#20c997"/>
+      <stop offset="50%" stop-color="#4d8bff"/>
+      <stop offset="100%" stop-color="#6f42c1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.4" r="0.55">
+      <stop offset="0%" stop-color="#4d8bff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#4d8bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1500" height="500" fill="#0d1117"/>
+  <rect width="1500" height="500" fill="url(#glow)"/>
+
+  <!-- Aurora ribbons -->
+  <path d="M0 300 C 250 180, 450 420, 750 300 S 1250 120, 1500 260 L 1500 500 L 0 500 Z" fill="url(#aurora)" opacity="0.9"/>
+  <path d="M0 360 C 300 250, 520 460, 820 330 S 1300 200, 1500 330 L 1500 500 L 0 500 Z" fill="#0d1117" opacity="0.8"/>
+  <path d="M0 410 C 320 320, 560 480, 860 370 S 1330 280, 1500 390 L 1500 500 L 0 500 Z" fill="#6f42c1" opacity="0.55"/>
+
+  <!-- Waveform -->
+  <g stroke="url(#wave)" stroke-width="16" stroke-linecap="round">
+    <path d="M 1080 250 L 1080 120"/>
+    <path d="M 1140 250 L 1140 160"/>
+    <path d="M 1200 250 L 1200 100"/>
+    <path d="M 1260 250 L 1260 160"/>
+    <path d="M 1320 250 L 1320 120"/>
+    <path d="M 1380 250 L 1380 180"/>
+  </g>
+  <g stroke="url(#wave)" stroke-width="16" stroke-linecap="round" opacity="0.6">
+    <path d="M 1110 250 L 1110 210"/>
+    <path d="M 1170 250 L 1170 230"/>
+    <path d="M 1230 250 L 1230 190"/>
+    <path d="M 1290 250 L 1290 230"/>
+    <path d="M 1350 250 L 1350 210"/>
+  </g>
+
+  <!-- Title -->
+  <text x="80" y="250" font-family="'Segoe UI', Arial, sans-serif" font-size="96" font-weight="700" fill="url(#text)" letter-spacing="6">AURORA</text>
+  <text x="82" y="330" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="300" fill="#9db8ff" letter-spacing="10">AUDIO ENGINE</text>
+  <text x="84" y="392" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="300" fill="#20c997" letter-spacing="4">ULTRA-LOW-LATENCY VIRTUAL AUDIO ROUTING &amp; MIXING</text>
+</svg>

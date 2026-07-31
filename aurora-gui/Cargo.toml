@@ -1,0 +1,14 @@
+[package]
+name = "aurora-gui"
+version.workspace = true
+edition.workspace = true
+description = "AURORA AUDIO ENGINE X - futuristic glass interface"
+
+[[bin]]
+name = "aurora"
+path = "src/main.rs"
+
+[dependencies]
+aurora-core = { path = "../aurora-core" }
+eframe = "0.35"
+egui = "0.35"

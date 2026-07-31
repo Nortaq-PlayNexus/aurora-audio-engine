@@ -1,0 +1,22 @@
+---
+name: Config
+about: Report an issue specific to a profile, device setup, or latency config
+title: "[CONFIG] "
+labels: ["configuration"]
+assignees: ""
+---
+
+## Setup
+- **Profile:** [e.g. Rust Outpost]
+- **Sample rate / buffer:** [e.g. 48 kHz, 64 frames]
+- **Mode:** [shared / exclusive]
+- **Devices used:** Track A / Track B / Mic / Monitor / Virtual mic target
+
+## Issue
+What happened.
+
+## Expected
+What should happen.
+
+## Logs / screenshots
+Attach any relevant logs, crash reports, or screenshots.

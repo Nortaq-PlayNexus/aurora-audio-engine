@@ -1,0 +1,19 @@
+---
+name: Documentation
+about: Report missing or incorrect documentation
+title: "[DOCS] "
+labels: ["documentation"]
+assignees: ""
+---
+
+## Page / section
+Which document or section is affected.
+
+## Problem
+What's missing, incorrect, or unclear.
+
+## Suggested fix
+What the documentation should say.
+
+## Additional context
+Anything else relevant.

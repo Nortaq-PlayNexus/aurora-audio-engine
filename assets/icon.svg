@@ -1,0 +1,34 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="128" x2="256" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#20c997"/>
+      <stop offset="50%" stop-color="#4d8bff"/>
+      <stop offset="100%" stop-color="#6f42c1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)" stroke="#4d8bff" stroke-width="3"/>
+
+  <g stroke="url(#wave)" stroke-width="12" stroke-linecap="round">
+    <path d="M 56 128 L 56 62"/>
+    <path d="M 92 128 L 92 78"/>
+    <path d="M 128 128 L 128 48"/>
+    <path d="M 164 128 L 164 78"/>
+    <path d="M 200 128 L 200 62"/>
+  </g>
+  <g stroke="url(#wave)" stroke-width="12" stroke-linecap="round" opacity="0.55">
+    <path d="M 74 128 L 74 106"/>
+    <path d="M 110 128 L 110 114"/>
+    <path d="M 146 128 L 146 96"/>
+    <path d="M 182 128 L 182 114"/>
+  </g>
+
+  <circle cx="128" cy="38" r="5" fill="#20c997">
+    <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.5;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

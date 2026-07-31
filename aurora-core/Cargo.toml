@@ -1,0 +1,9 @@
+[package]
+name = "aurora-core"
+version.workspace = true
+edition.workspace = true
+description = "AURORA AUDIO ENGINE X core: WASAPI capture/render, DSP, virtual mic bridge"
+
+[dependencies]
+windows.workspace = true
+rustfft.workspace = true

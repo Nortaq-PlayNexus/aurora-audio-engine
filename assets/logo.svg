@@ -1,0 +1,57 @@
+<svg width="480" height="480" viewBox="0 0 480 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aurora" x1="60" y1="60" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4d8bff"/>
+      <stop offset="35%" stop-color="#6f42c1"/>
+      <stop offset="70%" stop-color="#20c997"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="40" y1="240" x2="440" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#20c997"/>
+      <stop offset="50%" stop-color="#4d8bff"/>
+      <stop offset="100%" stop-color="#6f42c1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0%" stop-color="#4d8bff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4d8bff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect x="0" y="0" width="480" height="480" rx="96"/></clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="480" height="480" fill="#0d1117"/>
+  <rect width="480" height="480" fill="url(#glow)"/>
+
+  <!-- Aurora ribbon: layered bezier waves -->
+  <g clip-path="url(#round)" opacity="0.85">
+    <path d="M-20 300 C 80 200, 140 360, 240 260 S 400 140, 500 220 L 500 480 L -20 480 Z" fill="url(#aurora)" opacity="0.9"/>
+    <path d="M-20 340 C 90 250, 150 400, 250 300 S 410 200, 500 280 L 500 480 L -20 480 Z" fill="#0d1117" opacity="0.75"/>
+    <path d="M-20 380 C 100 300, 170 440, 260 340 S 420 260, 500 330 L 500 480 L -20 480 Z" fill="#6f42c1" opacity="0.5"/>
+  </g>
+
+  <!-- Audio waveform: mirrored stems -->
+  <g stroke="url(#wave)" stroke-width="14" stroke-linecap="round">
+    <path d="M 120 240 L 120 120"/>
+    <path d="M 170 240 L 170 150"/>
+    <path d="M 220 240 L 220 96"/>
+    <path d="M 270 240 L 270 150"/>
+    <path d="M 320 240 L 320 120"/>
+    <path d="M 370 240 L 370 160"/>
+  </g>
+  <g stroke="url(#wave)" stroke-width="14" stroke-linecap="round" opacity="0.6">
+    <path d="M 145 240 L 145 196"/>
+    <path d="M 195 240 L 195 214"/>
+    <path d="M 245 240 L 245 176"/>
+    <path d="M 295 240 L 295 214"/>
+    <path d="M 345 240 L 345 196"/>
+  </g>
+
+  <!-- Baseline -->
+  <path d="M 60 240 H 420" stroke="#20c997" stroke-width="4" opacity="0.5"/>
+
+  <!-- Small glow dot above the tallest stem -->
+  <circle cx="220" cy="80" r="8" fill="#4d8bff">
+    <animate attributeName="r" values="6;10;6" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.5;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
