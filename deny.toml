@@ -27,7 +27,7 @@ skip = [
 skip-tree = []
 
 [bans]
-multiple-versions = "allow"
+multiple-versions = "warn"
 
 [graph]
 # Keep the default graph checks enabled.
