@@ -2,6 +2,7 @@
 name = "aurora-core"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 description = "AURORA AUDIO ENGINE X core: WASAPI capture/render, DSP, virtual mic bridge"
 
 [dependencies]
