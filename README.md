@@ -48,6 +48,12 @@ now a general platform for streamers, musicians, and power users.
 - **Clean-room engineered** — `windows` FFI, lock-free SPSC ring buffers, and a
   fully test-covered DSP core.
 
+## Screenshots
+
+| Main interface | DSP chain |
+|:---:|:---:|
+| *Screenshot coming soon* | *Screenshot coming soon* |
+
 ## Repository layout
 
 ```
